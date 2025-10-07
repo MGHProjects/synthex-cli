@@ -1,0 +1,30 @@
+{
+  "last_request": "plan",
+  "tasks": [
+    {
+      "id": 1,
+      "title": "1) Crear estructura del proyecto",
+      "status": "done",
+      "result": "RESULT: done\nDetalles: archivo creado /commit simulated"
+    },
+    {
+      "id": 2,
+      "title": "2) Implementar API básica (endpoints CRUD)",
+      "status": "done",
+      "result": "RESULT: done\nDetalles: archivo creado /commit simulated"
+    },
+    {
+      "id": 3,
+      "title": "3) Añadir Dockerfile y docker-compose",
+      "status": "done",
+      "result": "RESULT: done\nDetalles: archivo creado /commit simulated"
+    },
+    {
+      "id": 4,
+      "title": "4) Crear tests básicos",
+      "status": "done",
+      "result": "RESULT: done\nDetalles: archivo creado /commit simulated"
+    }
+  ],
+  "tests": "OK: todos los tests pasan"
+}

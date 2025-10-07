@@ -1,0 +1,34 @@
+Desglosa en tareas concretas y numeradas: {user_request}\nRespuesta en lista separada por lineas. Por ejemplo:\n1) Tarea 1\n2) Tarea 2\n3) Tarea 3 \n4) Tarea 4
+Respuesta en formato JSON.
+
+Ejemplo de respuesta:
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Tarea 1",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "id": 2,
+            "title": "Tarea 2",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "id": 3,
+            "title": "Tarea 3",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "id": 4,
+            "title": "Tarea 4",
+            "status": "pending",
+            "result": null
+        }
+    ]
+}
+
+Asegúrate de que las tareas sean concretas y numeradas.
